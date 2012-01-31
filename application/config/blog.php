@@ -7,8 +7,8 @@ $config['first_name'] = "John";
 $config['last_name'] = "Doe";
 $config['contact_email'] = "example@example.com";
 $config['site_description'] = "Just another embr blog.";
-$config['admin_email'] = 'ADMINEMAIL';
-$config['admin_pass'] = 'ADMINPASS';
+$config['admin_email'] = '168751+jiji262@users.noreply.github.com';
+$config['admin_pass'] = 'password';
 
 /* Theme Settings */
 $config['style'] = "helvetica";
